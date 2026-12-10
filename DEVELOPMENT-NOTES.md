@@ -13,3 +13,9 @@ A quality checklist for the HTML capstone project.
 - Review repeated markup for consistency.
 - Improve link labels and page-to-page navigation.
 - Compress large assets before publishing.
+
+
+## Review update — 2026-12-10
+- [ ] Walk through the main user journey from the landing page to the key content.
+- [ ] Check that navigation labels remain consistent across pages.
+- [ ] Verify empty, invalid, and successful form states where forms are present.
